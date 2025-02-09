@@ -12,15 +12,9 @@
 
 ***
 
-## Getting Started
+## Prerequisites
 
-Launch your preferred terminal and navigate to a empty working directory.  
-Clone IEAudio4Linux to the working directory. 
-```bat   
-git clone https://github.com/Interactive-Echoes/IEAudio4Linux.git
-cd IEAudio4Linux
-```
-IEAudio4Linux uses CMake as its build system. To get started, ensure you have CMake installed and follow these steps:
+IEAudio4Linux requires the ALSA (Advanced Linux Sound Architecture) Library Development package to be installed.
 
 1. **Install Alsa development tools:**   
      * Using apt:
@@ -32,13 +26,23 @@ IEAudio4Linux uses CMake as its build system. To get started, ensure you have CM
        sudo dnf install alsa-lib-devel
        ```   
 
-2. **Generate Build Files:**  
+## Getting Started
+
+Launch your preferred terminal and navigate to a empty working directory.  
+Clone IEAudio4Linux to the working directory. 
+```bat   
+git clone https://github.com/Interactive-Echoes/IEAudio4Linux.git
+cd IEAudio4Linux
+```
+IEAudio4Linux uses CMake as its build system. To get started, ensure you have CMake installed and follow these steps:
+
+1. **Generate Build Files:**  
     ```bat
     cmake -S . -B ./build
     ```
     This command creates a `./build` directory where all the CMake-generated files will be placed.
 
-3. **Build IEAudio4Linux:**  
+2. **Build IEAudio4Linux:**  
     ```bat
     cmake --build ./build
     ```
