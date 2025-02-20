@@ -14,17 +14,25 @@
 
 ## Prerequisites
 
+### Compiling IEAudio4Linux
+
 IEAudio4Linux requires the ALSA (Advanced Linux Sound Architecture) Library Development package to be installed.
 
-1. **Install Alsa development tools:**   
-     * Using apt:
-       ```bat
-       sudo apt install libasound2-dev
-       ```
-     * Using dnf:
-       ```bat
-       sudo dnf install alsa-lib-devel
-       ```   
+#### RHEL Based (Fedora)
+
+On Red Hat and derivatives like Fedora:
+
+```sh
+sudo dnf install alsa-lib-devel
+```
+
+#### Debian Based (Ubuntu)
+
+On Debian and derivatives like Ubuntu:
+
+```sh
+sudo apt install libasound2-dev
+```
 
 ## Getting Started
 
